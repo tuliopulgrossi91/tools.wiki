@@ -1,3 +1,5 @@
+[Krita](https://krita.org/en/)
+
 [Piskel App](https://www.piskelapp.com/)
 
 [Online Audio Converter](https://online-audio-converter.com)
@@ -19,6 +21,12 @@
 [Bosca Ceoil Online](https://online.boscaceoil.net/#!/)
 
 [Hacknplan](https://app.hacknplan.com/)
+
+[Blender](https://www.blender.org/)
+
+[Unity](https://unity.com/pt)
+
+[Godot](https://godotengine.org/)
 
 ## Others
 
